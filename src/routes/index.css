@@ -1,0 +1,11 @@
+#add-note {
+    position: absolute;
+    bottom: 16px;
+    right: calc((100vw - var(--max-width)) / 2 + 16px);
+}
+
+@media screen and (max-width: 1280px) {
+    #add-note {
+        right: 16px;
+    }
+}

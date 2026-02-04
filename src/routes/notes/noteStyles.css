@@ -1,0 +1,12 @@
+#aspect-container {
+    margin-top: 16px;
+}
+
+#tasting-category-selection {
+    align-self: center;
+    width: 250px;
+
+    > button {
+        flex: 1;
+    }
+}
